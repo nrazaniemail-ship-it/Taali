@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تعالی | خودارزیابی الگوی ۱۴۰۴</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f3f5f4;--surf:#fff;--surf2:#e9eeeb;--ink:#14201b;--mute:#5d6b65;--line:#d5dcd8;--acc:#0b7f59;--on:#fff;--r:14px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1512;--surf:#17211c;--surf2:#212e28;--ink:#e8efeb;--mute:#9aaaa2;--line:#2c3a33}}
+:root[data-theme="dark"]{--bg:#0e1512;--surf:#17211c;--surf2:#212e28;--ink:#e8efeb;--mute:#9aaaa2;--line:#2c3a33}
+:root[data-pal="graphite"]{--acc:#4a5563}
+:root[data-pal="midnight"]{--acc:#3a4fd8}
+:root[data-pal="royal"]{--acc:#7a3fc4}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.7 "Vazirmatn",Tahoma,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+button:focus-visible,summary:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{max-width:720px;margin:auto;padding:10px 14px;display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800}
+.hd b{font-size:17px;font-weight:800}.hd small{color:var(--mute);display:block;line-height:1.2;font-size:12px}
+main{max-width:720px;margin:auto;padding:14px 14px 100px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:0 0 12px}
+h2{font-size:15px;font-weight:800;margin:0 0 10px}
+.mute{color:var(--mute);margin:0}
+.big{font-size:44px;font-weight:800;line-height:1.1}.big small{font-size:15px;color:var(--mute);font-weight:400}
+.bar{display:block;height:8px;border-radius:8px;background:var(--surf2);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:8px}
+.bar.lg{height:12px;margin:12px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:var(--mute);font-size:13px}.two b{display:block;font-size:20px;color:var(--ink)}
+.row{display:grid;grid-template-columns:5.2em 1fr 5.5em;gap:10px;align-items:center;width:100%;min-height:44px;text-align:right}
+.rv{text-align:left;font-weight:600}.rv small{color:var(--mute);font-weight:400}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:2px}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:20px;background:var(--surf);border:1px solid var(--line)}
+.chip.on,.seg button.on,.sw.on,nav a.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+details.card{padding:0}
+summary{list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 16px;min-height:48px;cursor:pointer;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary em{font-style:normal;color:var(--mute);font-weight:400;white-space:nowrap}
+summary::after{content:"‹";color:var(--mute);transition:transform .2s}
+details[open]>summary::after{transform:rotate(-90deg)}
+.in{padding:0 16px 16px}
+.el{margin:0 0 12px}.el b{display:block;font-weight:600;margin-bottom:6px;font-size:14px}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;min-height:44px;border-radius:10px;background:var(--surf2);border:1px solid var(--line);font-size:13px}
+textarea{width:100%;min-height:76px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:10px;resize:vertical}
+.sws{display:flex;gap:10px;flex-wrap:wrap}
+.sw{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surf2);display:flex;align-items:center;gap:8px}
+.sw i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.ord{display:flex;align-items:center;justify-content:space-between;min-height:48px;border-top:1px solid var(--line)}
+.ord:first-of-type{border-top:0}
+.ord span button{width:44px;height:44px;border-radius:10px;background:var(--surf2);margin-inline-start:6px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;background:var(--acc);color:var(--on);font-weight:600}
+.btn.ghost{background:var(--surf2);color:var(--ink)}
+nav{position:fixed;inset:auto 0 0;z-index:9;background:var(--surf);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px))}
+nav div{max-width:720px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+nav a{display:grid;place-items:center;min-height:44px;border-radius:12px;text-decoration:none;color:var(--ink);font-weight:600;border:1px solid transparent}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="hd"><div class="logo">ت</div><div><b>تعالی</b><small>خودارزیابی الگوی ۱۴۰۴</small></div></div></header>
+<main id="app"></main>
+<nav><div><a href="#home" id="n-home">داشبورد</a><a href="#assess" id="n-assess">ارزیابی</a><a href="#prefs" id="n-prefs">تنظیمات</a></div></nav>
+<script>
+const E=['رویکرد','جاری‌سازی','ارزیابی و اصلاح'],R=['مربوط بودن و قابلیت استفاده','عملکرد'],LV=[0,25,50,75,100];
+const C=[
+{n:'رهبری',w:100,s:[['جهت‌گیری استراتژیک و فرهنگ سازمانی',25],['تعامل با ذی‌نفعان کلیدی',25],['هدایت نوآوری و تحول',25],['حاکمیت سازمانی و مسئولیت‌پذیری اجتماعی',25]]},
+{n:'استراتژی',w:80,s:[['درک اکوسیستم، ذی‌نفعان کلیدی و قابلیت‌های سازمان',25],['توسعه و همسوسازی استراتژی',25],['توسعه نظام مدیریت و عملکرد استراتژیک',30]]},
+{n:'کارکنان',w:100,s:[['برنامه‌ریزی و تأمین',25],['توسعه و مدیریت عملکرد',25],['ارتباطات و روابط کار',25],['جبران خدمت و نگهداشت',25]]},
+{n:'قابلیت‌ها',w:90,s:[['فرایندها و ریسک',25],['نوآوری و فناوری',20],['داده‌ها، اطلاعات و دانش',25],['مالی و سرمایه‌گذاری',20]]},
+{n:'مشتریان',w:80,s:[['اطلاعات بازار و نیازها و انتظارات مشتریان',25],['استراتژی و برنامه بازاریابی',30],['روابط سودمند و تجربه مشتریان',25]]},
+{n:'عملیات',w:100,s:[['شرکای تجاری و تأمین‌کنندگان',25],['دارایی‌ها و منابع طبیعی',25],['طراحی و توسعه محصولات و خدمات',25],['تولید محصولات و خدمات',25]]},
+{n:'نتایج',w:450,r:1,s:[['مشتریان · برداشت‌ها',65],['مشتریان · شاخص‌های عملکردی',35],['کارکنان · برداشت‌ها',65],['کارکنان · شاخص‌های عملکردی',35],['جامعه · برداشت‌ها',25],['جامعه · شاخص‌های عملکردی',25],['شرکا و تأمین‌کنندگان · برداشت‌ها',25],['شرکا و تأمین‌کنندگان · شاخص‌های عملکردی',25],['سازمانی · برداشت‌های مالکان و نهادهای بالادستی',30],['سازمانی · دستاوردهای استراتژیک',60],['سازمانی · شاخص‌های کلیدی عملیاتی',60]]}
+];
+const PAL={emerald:['زمرد','#0b7f59'],graphite:['گرافیت','#4a5563'],midnight:['نیمه‌شب','#3a4fd8'],royal:['سلطنتی','#7a3fc4']};
+const LAY={crit:'امتیاز معیارها',done:'پیشرفت تکمیل',focus:'اولویت بهبود'};
+let S={lv:{},note:{},p:{theme:'system',pal:'emerald',order:['crit','done','focus']}};
+try{const x=JSON.parse(localStorage.getItem('taali1')||'null');if(x)S={...S,...x,p:{...S.p,...x.p}}}catch(e){}
+const save=()=>{try{localStorage.setItem('taali1',JSON.stringify(S))}catch(e){}};
+const K=(c,i)=>c+'.'+i,nEl=c=>C[c].r?2:3,lvs=(c,i)=>S.lv[K(c,i)]||[0,0,0];
+const sc=(c,i)=>{const a=lvs(c,i).slice(0,nEl(c));return a.reduce((x,y)=>x+LV[y],0)/a.length/100*C[c].s[i][1]};
+const cs=c=>C[c].s.reduce((t,_,i)=>t+sc(c,i),0);
+const fa=n=>(Math.round(n*10)/10).toLocaleString('fa-IR');
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+let cur=0,armed=false;const open=new Set(),app=document.getElementById('app');
+
+function home(){
+ const tot=C.reduce((t,_,c)=>t+cs(c),0),en=[0,1,2,3,4,5].reduce((t,c)=>t+cs(c),0),rs=cs(6);
+ let done=0,all=0;C.forEach((x,c)=>x.s.forEach((_,i)=>{all++;if(lvs(c,i).slice(0,nEl(c)).some(v=>v>0))done++}));
+ let g=0;C.forEach((x,c)=>{if(x.w-cs(c)>x.w-cs(g))g=c});
+ const L={
+  crit:`<section class="card"><h2>امتیاز معیارها</h2>${C.map((x,c)=>`<button class="row" data-go="${c}"><span>${x.n}</span><span class="bar"><i style="width:${cs(c)/x.w*100}%"></i></span><span class="rv">${fa(cs(c))}<small>/${fa(x.w)}</small></span></button>`).join('')}</section>`,
+  done:`<section class="card"><h2>پیشرفت تکمیل</h2><p class="mute">${fa(done)} از ${fa(all)} زیرمعیار امتیاز گرفته‌اند.</p><span class="bar lg"><i style="width:${done/all*100}%"></i></span></section>`,
+  focus:`<section class="card"><h2>اولویت بهبود</h2>${tot==0?'<p class="mute">هنوز امتیازی ثبت نشده است. از معیار رهبری شروع کنید.</p>':`<p class="mute">بیشترین فاصله تا حداکثر امتیاز مربوط به «${C[g].n}» است (${fa(C[g].w-cs(g))} امتیاز).</p>`}<p><button class="btn" data-go="${tot==0?0:g}">${tot==0?'شروع ارزیابی':'ارزیابی '+C[g].n}</button></p></section>`
+ };
+ return `<section class="card"><h2>امتیاز کل</h2><div class="big">${fa(tot)} <small>از ۱٬۰۰۰</small></div><span class="bar lg"><i style="width:${tot/10}%"></i></span><div class="two"><div>توانمندسازها<b>${fa(en)}</b>از ۵۵۰</div><div>نتایج<b>${fa(rs)}</b>از ۴۵۰</div></div></section>`+S.p.order.map(k=>L[k]).join('');
+}
+function assess(){
+ const x=C[cur],els=x.r?R:E;
+ return `<div class="chips">${C.map((y,c)=>`<button class="chip${c==cur?' on':''}" data-c="${c}">${y.n}</button>`).join('')}</div>
+ <section class="card"><h2>${x.n}</h2><p class="mute">امتیاز فعلی ${fa(cs(cur))} از ${fa(x.w)}. برای هر عنصر، سطح شواهد را انتخاب کنید.</p></section>
+ ${x.s.map(([n,w],i)=>{const k=K(cur,i);return `<details class="card" data-k="${k}"${open.has(k)?' open':''}><summary><span>${n}</span><em>${fa(sc(cur,i))}/${fa(w)}</em></summary><div class="in">${els.map((e,j)=>`<div class="el"><b>${e}</b><div class="seg">${LV.map((v,l)=>`<button data-k="${k}" data-j="${j}" data-l="${l}" class="${lvs(cur,i)[j]==l?'on':''}">${fa(v)}٪</button>`).join('')}</div></div>`).join('')}<textarea data-n="${k}" placeholder="شواهد و توضیح: چگونه این موضوع را اجرا می‌کنید؟">${esc(S.note[k]||'')}</textarea></div></details>`}).join('')}`;
+}
+function prefs(){
+ const t=S.p.theme;
+ return `<details class="card" open><summary>ظاهر</summary><div class="in"><div class="el"><b>پوسته</b><div class="seg">${[['light','روشن'],['dark','تیره'],['system','سیستم']].map(([v,l])=>`<button data-t="${v}" class="${t==v?'on':''}">${l}</button>`).join('')}</div></div><div class="el"><b>رنگ تأکیدی</b><div class="sws">${Object.entries(PAL).map(([k,[l,c]])=>`<button class="sw${S.p.pal==k?' on':''}" data-p="${k}"><i style="background:${c}"></i>${l}</button>`).join('')}</div></div></div></details>
+ <details class="card"><summary>چیدمان داشبورد</summary><div class="in">${S.p.order.map((k,i)=>`<div class="ord"><span>${LAY[k]}</span><span><button data-m="${i}" data-d="-1" aria-label="بالا">▲</button><button data-m="${i}" data-d="1" aria-label="پایین">▼</button></span></div>`).join('')}</div></details>
+ <details class="card"><summary>داده‌ها</summary><div class="in"><p class="mute">امتیازها و یادداشت‌ها فقط روی همین دستگاه ذخیره می‌شوند.</p><p><button class="btn ghost" data-reset>${armed?'دوباره بزنید تا همه پاک شود':'پاک‌کردن همه امتیازها'}</button></p></div></details>`;
+}
+function theme(){const d=document.documentElement;d.dataset.pal=S.p.pal;S.p.theme=='system'?d.removeAttribute('data-theme'):d.dataset.theme=S.p.theme}
+function route(){
+ const h=location.hash.slice(1),v=['assess','prefs'].includes(h)?h:'home';
+ app.innerHTML=v=='home'?home():v=='assess'?assess():prefs();
+ ['home','assess','prefs'].forEach(n=>document.getElementById('n-'+n).classList.toggle('on',n==v));
+}
+addEventListener('hashchange',()=>{armed=false;route();scrollTo(0,0)});
+app.addEventListener('toggle',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k)e.target.open?open.add(k):open.delete(k)},true);
+app.addEventListener('input',e=>{const k=e.target.dataset.n;if(k){S.note[k]=e.target.value;save()}});
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go!==undefined){cur=+d.go;location.hash='#assess'}
+ else if(d.c!==undefined){cur=+d.c;route()}
+ else if(d.l!==undefined){const a=S.lv[d.k]||[0,0,0];a[+d.j]=+d.l;S.lv[d.k]=a;save();route()}
+ else if(d.t){S.p.theme=d.t;save();theme();route()}
+ else if(d.p){S.p.pal=d.p;save();theme();route()}
+ else if(d.m!==undefined){const i=+d.m,j=i+ +d.d,o=S.p.order;if(j>=0&&j<o.length){[o[i],o[j]]=[o[j],o[i]];save();route()}}
+ else if(d.reset!==undefined){if(armed){S.lv={};S.note={};armed=false;save()}else armed=true;route()}
+});
+theme();route();
+</script>
+</body>
+</html>
