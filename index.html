@@ -3,72 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>تعالی | خودارزیابی الگوی ۱۴۰۴</title>
+<title>تعالی | اظهارنامه تعالی سازمانی ۱۴۰۴</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<script>try{var t=JSON.parse(localStorage.getItem('taali2')).p.theme;if(t&&t!='auto')document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{--bg:#f3f5f4;--surf:#fff;--surf2:#e9eeeb;--ink:#14201b;--mute:#5d6b65;--line:#d5dcd8;--acc:#0b7f59;--on:#fff;--r:14px;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1512;--surf:#17211c;--surf2:#212e28;--ink:#e8efeb;--mute:#9aaaa2;--line:#2c3a33}}
-:root[data-theme="dark"]{--bg:#0e1512;--surf:#17211c;--surf2:#212e28;--ink:#e8efeb;--mute:#9aaaa2;--line:#2c3a33}
-:root[data-pal="graphite"]{--acc:#4a5563}
-:root[data-pal="midnight"]{--acc:#3a4fd8}
-:root[data-pal="royal"]{--acc:#7a3fc4}
+:root{--bg:#eef0f5;--card:#fff;--sub:#fff;--ink:#151a24;--mute:#667085;--line:#d5d9e2;--acc:#d4a843;--on:#1a1405;--accT:color-mix(in srgb,var(--acc) 55%,#000);--navy:#e3eaf7;--pur:#ebe6fa;--grn:#dcf0ec;--dk:#f5f6fa;--fs:1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e14;--card:#121722;--sub:#0e131d;--ink:#f2f4f8;--mute:#8f9bb0;--line:#273044;--accT:var(--acc);--navy:#172236;--pur:#221e3e;--grn:#16292a;--dk:#10151f}}
+:root[data-theme="dark"]{--bg:#0b0e14;--card:#121722;--sub:#0e131d;--ink:#f2f4f8;--mute:#8f9bb0;--line:#273044;--accT:var(--acc);--navy:#172236;--pur:#221e3e;--grn:#16292a;--dk:#10151f}
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.7 "Vazirmatn",Tahoma,system-ui,sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-button,textarea{font:inherit;color:inherit}
-button{cursor:pointer;border:0;background:none;padding:0}
-button:focus-visible,summary:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
-.hd{max-width:720px;margin:auto;padding:10px 14px;display:flex;align-items:center;gap:10px}
-.logo{width:34px;height:34px;border-radius:10px;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800}
-.hd b{font-size:17px;font-weight:800}.hd small{color:var(--mute);display:block;line-height:1.2;font-size:12px}
-main{max-width:720px;margin:auto;padding:14px 14px 100px}
-.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:0 0 12px}
-h2{font-size:15px;font-weight:800;margin:0 0 10px}
-.mute{color:var(--mute);margin:0}
-.big{font-size:44px;font-weight:800;line-height:1.1}.big small{font-size:15px;color:var(--mute);font-weight:400}
-.bar{display:block;height:8px;border-radius:8px;background:var(--surf2);overflow:hidden}
-.bar i{display:block;height:100%;background:var(--acc);border-radius:8px}
-.bar.lg{height:12px;margin:12px 0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:var(--mute);font-size:13px}.two b{display:block;font-size:20px;color:var(--ink)}
-.row{display:grid;grid-template-columns:5.2em 1fr 5.5em;gap:10px;align-items:center;width:100%;min-height:44px;text-align:right}
-.rv{text-align:left;font-weight:600}.rv small{color:var(--mute);font-weight:400}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:2px}
-.chip{flex:none;min-height:40px;padding:0 14px;border-radius:20px;background:var(--surf);border:1px solid var(--line)}
-.chip.on,.seg button.on,.sw.on,nav a.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
-details.card{padding:0}
-summary{list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 16px;min-height:48px;cursor:pointer;font-weight:600}
-summary::-webkit-details-marker{display:none}
-summary em{font-style:normal;color:var(--mute);font-weight:400;white-space:nowrap}
-summary::after{content:"‹";color:var(--mute);transition:transform .2s}
-details[open]>summary::after{transform:rotate(-90deg)}
-.in{padding:0 16px 16px}
-.el{margin:0 0 12px}.el b{display:block;font-weight:600;margin-bottom:6px;font-size:14px}
-.seg{display:flex;gap:6px}
-.seg button{flex:1;min-height:44px;border-radius:10px;background:var(--surf2);border:1px solid var(--line);font-size:13px}
-textarea{width:100%;min-height:76px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:10px;resize:vertical}
-.sws{display:flex;gap:10px;flex-wrap:wrap}
-.sw{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surf2);display:flex;align-items:center;gap:8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 calc(15px*var(--fs))/1.7 "Vazirmatn",Tahoma,system-ui,sans-serif}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+a{color:inherit}
+.w{max-width:720px;margin:auto;padding:0 14px}
+header{border-bottom:1px solid var(--line);padding:12px 0 10px}
+.r1{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25em}.brand sup{font-weight:400;color:var(--mute);font-size:.6em}
+.lg{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#25408a,#3b6fd8);color:#fff;display:grid;place-items:center;font-style:normal}
+.circ,.pill{height:48px;border-radius:50%;min-width:48px;border:1px solid var(--line);background:var(--card);font-size:1.4em}
+.pill{border-radius:14px;padding:0 12px;font-size:.85em;color:var(--accT);font-weight:800;max-width:34%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.clk{display:flex;align-items:baseline;gap:12px;margin-top:6px}.clk b{font-size:3em;line-height:1.1;direction:ltr;font-variant-numeric:tabular-nums;font-weight:800}.clk span,.dt{color:var(--mute)}
+main{padding-top:14px;padding-bottom:160px}
+.lc{border-radius:28px;margin:0 0 14px;padding:14px 16px;border:1px solid var(--line);background:var(--card)}
+.navy{background:var(--navy);border-inline-start:6px solid #5b9bff}.purple{background:var(--pur);border-inline-start:6px solid #a58bff}.green{background:var(--grn)}.dark{background:var(--dk)}
+.lh{display:flex;align-items:center;gap:10px}.lt{flex:1;min-width:0}.lt b{display:block;font-weight:800;line-height:1.5}.lt small{display:block;color:var(--mute);font-size:.8em}
+.ic{width:46px;height:46px;flex:none;border-radius:14px;border:1px solid var(--line);display:grid;place-items:center;font-size:1.4em}
+.mn,.ch{width:46px;height:46px;flex:none;border-radius:14px;border:1px solid var(--line);font-size:1.3em}
+.ch{width:42px;height:42px;font-size:.8em;color:var(--accT);background:color-mix(in srgb,var(--acc) 14%,var(--card));border-color:color-mix(in srgb,var(--acc) 40%,transparent)}
+.lb{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.mu{display:flex;gap:8px;margin-top:10px}
+.sc{background:var(--sub);border:1px solid var(--line);border-radius:22px;padding:14px;margin-bottom:12px}
+.sc h3,h2{margin:0 0 8px;font-size:1em;display:flex;gap:8px;align-items:center}
+.mute{color:var(--mute);margin:0 0 10px;font-size:.88em}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
+.seg button,.bt,.chip,.mu button{min-height:46px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--sub);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.on{background:var(--acc)!important;color:var(--on)!important;border-color:var(--acc)!important;font-weight:600}
+.go{background:var(--acc)!important;color:var(--on)!important;font-weight:800;border-color:var(--acc)!important}
+.row{display:flex;gap:8px;margin:8px 0}.rw{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0}.rw h3{margin:0}
+input,textarea{width:100%;border-radius:14px;border:1px solid var(--line);background:var(--sub);padding:12px;min-height:46px}
+textarea{resize:vertical}
+.tg{width:64px;height:38px;border-radius:19px;background:var(--line);position:relative;flex:none}
+.tg::after{content:"";position:absolute;top:4px;inset-inline-start:4px;width:30px;height:30px;border-radius:50%;background:#fff;transition:inset .2s}
+.tg.on::after{inset-inline-start:30px;background:#111}
+.bg2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+.bb{min-height:130px;border-radius:20px;border:2px solid color-mix(in srgb,var(--acc) 60%,transparent);display:grid;place-items:center;text-align:center;padding:10px;background:var(--sub)}.bb span{font-size:2em}.bb small{color:var(--mute)}
 .sw i{width:16px;height:16px;border-radius:50%;display:inline-block}
-.ord{display:flex;align-items:center;justify-content:space-between;min-height:48px;border-top:1px solid var(--line)}
-.ord:first-of-type{border-top:0}
-.ord span button{width:44px;height:44px;border-radius:10px;background:var(--surf2);margin-inline-start:6px}
-.btn{min-height:44px;padding:0 16px;border-radius:10px;background:var(--acc);color:var(--on);font-weight:600}
-.btn.ghost{background:var(--surf2);color:var(--ink)}
-nav{position:fixed;inset:auto 0 0;z-index:9;background:var(--surf);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px))}
-nav div{max-width:720px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-nav a{display:grid;place-items:center;min-height:44px;border-radius:12px;text-decoration:none;color:var(--ink);font-weight:600;border:1px solid transparent}
+.big{font-size:44px;font-weight:800;line-height:1.1}.big small{font-size:15px;color:var(--mute);font-weight:400}
+.bar{display:block;height:8px;border-radius:8px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:8px}.bar.lg2{height:12px;margin:12px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:var(--mute);font-size:.85em}.two b{display:block;font-size:1.4em;color:var(--ink)}
+.cr{display:grid;grid-template-columns:5.2em 1fr 5.5em;gap:10px;align-items:center;width:100%;min-height:44px;text-align:right}.cr .v{text-align:left;font-weight:600}.cr small{color:var(--mute);font-weight:400}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px}.chips.v{flex-wrap:wrap;overflow:visible}.chip{flex:none}
+details.lc{padding:0}summary{list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 16px;min-height:48px;cursor:pointer;font-weight:600}
+summary::-webkit-details-marker{display:none}summary em,li em{font-style:normal;color:var(--mute);font-weight:400}summary::after{content:"‹";color:var(--mute)}details[open]>summary::after{transform:rotate(-90deg)}
+.in{padding:0 16px 16px}details>:not(summary):not(.in){margin-inline:16px}details>button{margin-bottom:16px}
+.el b{display:block;font-weight:600;margin:8px 0 6px;font-size:.9em}.el .seg{margin:0 0 8px}.el .seg button{flex:1;padding:0 4px;justify-content:center}
+.ord{display:flex;align-items:center;justify-content:space-between;min-height:48px}.ord button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);margin-inline-start:6px}
+nav{position:fixed;inset:auto 0 0;z-index:20;background:var(--card);border-top:1px solid var(--line);padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px))}
+nav div{max-width:720px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+nav a{display:grid;justify-items:center;gap:4px;padding:8px 2px;border-radius:18px;text-decoration:none;color:var(--mute);font-size:.78em}
+nav i{font-style:normal;width:44px;height:44px;border-radius:14px;border:1px solid var(--line);display:grid;place-items:center;font-size:1.5em}
+nav a.on{background:color-mix(in srgb,var(--acc) 14%,var(--card))!important;color:var(--accT)!important}
+nav a.on span{background:color-mix(in srgb,var(--acc) 25%,transparent);border-radius:12px;padding:0 10px}
+#fab{position:fixed;z-index:15;bottom:calc(112px + env(safe-area-inset-bottom,0px));display:grid;gap:10px}#fab.l{left:14px}#fab.r{right:14px}
+#fab button{min-height:52px;border-radius:26px;padding:0 18px;background:var(--acc);color:var(--on);font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.lk{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;place-items:center;text-align:center;padding:20px}.lk[hidden]{display:none}.big0{font-size:3em}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="hd"><div class="logo">ت</div><div><b>تعالی</b><small>خودارزیابی الگوی ۱۴۰۴</small></div></div></header>
-<main id="app"></main>
-<nav><div><a href="#home" id="n-home">داشبورد</a><a href="#assess" id="n-assess">ارزیابی</a><a href="#prefs" id="n-prefs">تنظیمات</a></div></nav>
+<div id="lk" class="lk" hidden><div><div class="big0">🔒</div><h2 style="justify-content:center">تعالی قفل است</h2><input id="lp" type="password" inputmode="numeric" maxlength="6" placeholder="PIN" autocomplete="off"><p id="lm" class="mute"></p></div></div>
+<header><div class="w"><div class="r1"><div class="brand"><i class="lg">ت</i><span>تعالی<sup>۱٫۰</sup></span></div><button id="th" class="circ" aria-label="تغییر پوسته"></button><button id="pj" class="pill" aria-label="پروژه فعال"></button></div><div class="clk"><b id="tm">00:00:00</b><span>به‌وقت تهران</span></div><div id="dt" class="dt"></div></div></header>
+<main class="w" id="app"></main>
+<div id="fab"></div>
+<nav><div><a href="#home" data-n="home"><i>📊</i><span>داشبورد</span></a><a href="#assess" data-n="assess"><i>📄</i><span>اظهارنامه</span></a><a href="#book" data-n="book"><i>📚</i><span>کتابچه</span></a><a href="#out" data-n="out"><i>📤</i><span>خروجی</span></a><a href="#prefs" data-n="prefs"><i>⚙️</i><span>تنظیمات</span></a></div></nav>
 <script>
 const E=['رویکرد','جاری‌سازی','ارزیابی و اصلاح'],R=['مربوط بودن و قابلیت استفاده','عملکرد'],LV=[0,25,50,75,100];
+const PDF='https://iranaward.imi.ir/Portals/19/%D8%A7%D9%84%DA%AF%D9%88%DB%8C%20%D8%AA%D8%B9%D8%A7%D9%84%DB%8C%20-%20%DA%86%D8%A7%D9%BE%20%D8%AF%D9%88%D9%85.pdf?ver=81D_NyQRmYRc0p4oSkDEGw%3d%3d';
 const C=[
 {n:'رهبری',w:100,s:[['جهت‌گیری استراتژیک و فرهنگ سازمانی',25],['تعامل با ذی‌نفعان کلیدی',25],['هدایت نوآوری و تحول',25],['حاکمیت سازمانی و مسئولیت‌پذیری اجتماعی',25]]},
 {n:'استراتژی',w:80,s:[['درک اکوسیستم، ذی‌نفعان کلیدی و قابلیت‌های سازمان',25],['توسعه و همسوسازی استراتژی',25],['توسعه نظام مدیریت و عملکرد استراتژیک',30]]},
@@ -76,63 +86,108 @@ const C=[
 {n:'قابلیت‌ها',w:90,s:[['فرایندها و ریسک',25],['نوآوری و فناوری',20],['داده‌ها، اطلاعات و دانش',25],['مالی و سرمایه‌گذاری',20]]},
 {n:'مشتریان',w:80,s:[['اطلاعات بازار و نیازها و انتظارات مشتریان',25],['استراتژی و برنامه بازاریابی',30],['روابط سودمند و تجربه مشتریان',25]]},
 {n:'عملیات',w:100,s:[['شرکای تجاری و تأمین‌کنندگان',25],['دارایی‌ها و منابع طبیعی',25],['طراحی و توسعه محصولات و خدمات',25],['تولید محصولات و خدمات',25]]},
-{n:'نتایج',w:450,r:1,s:[['مشتریان · برداشت‌ها',65],['مشتریان · شاخص‌های عملکردی',35],['کارکنان · برداشت‌ها',65],['کارکنان · شاخص‌های عملکردی',35],['جامعه · برداشت‌ها',25],['جامعه · شاخص‌های عملکردی',25],['شرکا و تأمین‌کنندگان · برداشت‌ها',25],['شرکا و تأمین‌کنندگان · شاخص‌های عملکردی',25],['سازمانی · برداشت‌های مالکان و نهادهای بالادستی',30],['سازمانی · دستاوردهای استراتژیک',60],['سازمانی · شاخص‌های کلیدی عملیاتی',60]]}
-];
-const PAL={emerald:['زمرد','#0b7f59'],graphite:['گرافیت','#4a5563'],midnight:['نیمه‌شب','#3a4fd8'],royal:['سلطنتی','#7a3fc4']};
+{n:'نتایج',w:450,r:1,s:[['مشتریان · برداشت‌ها',65],['مشتریان · شاخص‌های عملکردی',35],['کارکنان · برداشت‌ها',65],['کارکنان · شاخص‌های عملکردی',35],['جامعه · برداشت‌ها',25],['جامعه · شاخص‌های عملکردی',25],['شرکا و تأمین‌کنندگان · برداشت‌ها',25],['شرکا و تأمین‌کنندگان · شاخص‌های عملکردی',25],['سازمانی · برداشت‌های مالکان و نهادهای بالادستی',30],['سازمانی · دستاوردهای استراتژیک',60],['سازمانی · شاخص‌های کلیدی عملیاتی',60]]}];
+const DS=['رهبران چگونه آینده را ترسیم و محقق می‌کنند: جهت‌گیری استراتژیک، نوآوری، تعامل با ذی‌نفعان و حاکمیت سازمانی.','تحقق فلسفه وجودی و چشم‌انداز از راه درک اکوسیستم، توسعه استراتژی و نظام مدیریت عملکرد.','تعیین نیاز و شایستگی کارکنان و جذب، توسعه، ارتباطات و نگهداشت آنان برای عملکرد عالی.','توسعه قابلیت‌ها از راه فرایندها و ریسک، نوآوری و فناوری، دانش و منابع مالی.','بینش بازار، استراتژی بازاریابی و ایجاد روابط و تجربه خوشایند برای مشتریان.','مدیریت شرکا، دارایی‌ها و منابع، و طراحی و تولید محصولات و خدمات.','نتایج برداشتی و عملکردی ذی‌نفعان و نتایج سازمانی نسبت به جهت‌گیری استراتژیک.'];
+const CO=['رهبری آینده‌نگر و الهام‌بخش','نگرش سیستمی','مشتری‌مداری و ارزش‌آفرینی','یادگیری، بهبود و نوآوری','دلبستگی کارکنان','توسعه شراکت‌ها','توسعه قابلیت‌های سازمانی','مدیریت با چابکی','مسئولیت‌پذیری اجتماعی','نتایج برجسته پایدار'];
+const PL={gold:['طلایی','#d4a843'],emerald:['زمرد','#2fb67c'],royal:['سلطنتی','#9b7bff'],graphite:['گرافیت','#9aa7b8']};
 const LAY={crit:'امتیاز معیارها',done:'پیشرفت تکمیل',focus:'اولویت بهبود'};
-let S={lv:{},note:{},p:{theme:'system',pal:'emerald',order:['crit','done','focus']}};
-try{const x=JSON.parse(localStorage.getItem('taali1')||'null');if(x)S={...S,...x,p:{...S.p,...x.p}}}catch(e){}
-const save=()=>{try{localStorage.setItem('taali1',JSON.stringify(S))}catch(e){}};
-const K=(c,i)=>c+'.'+i,nEl=c=>C[c].r?2:3,lvs=(c,i)=>S.lv[K(c,i)]||[0,0,0];
+const $=s=>document.querySelector(s),fa=n=>(Math.round(n*10)/10).toLocaleString('fa-IR'),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const mg=(a,b)=>{for(const k in b)a[k]=b[k]&&typeof b[k]=='object'&&!Array.isArray(b[k])&&a[k]&&typeof a[k]=='object'?mg(a[k],b[k]):b[k];return a};
+const DEF=()=>({projects:[{id:'p1',name:'پروژه تعالی ۱'}],cur:'p1',d:{},p:{theme:'auto',pal:'gold',fs:1,chips:'h',order:['crit','done','focus'],cards:['proj','tpl','guide','stat','sec','font','fab','bg','pal','layout','lorder','priv','about'],fold:{},fab:{book:0,decl:0,side:'l'},lock:{on:0,len:4,pin:''},auto:{on:0,min:60}}});
+let S=DEF();try{const x=JSON.parse(localStorage.getItem('taali2')||'null');if(x)S=mg(S,x)}catch(e){}
+const save=()=>{try{localStorage.setItem('taali2',JSON.stringify(S))}catch(e){}};
+const pj=()=>S.projects.find(p=>p.id==S.cur)||S.projects[0],D=()=>S.d[S.cur]||(S.d[S.cur]={lv:{},note:{}});
+const nEl=c=>C[c].r?2:3,lvs=(c,i)=>D().lv[c+'.'+i]||[0,0,0];
 const sc=(c,i)=>{const a=lvs(c,i).slice(0,nEl(c));return a.reduce((x,y)=>x+LV[y],0)/a.length/100*C[c].s[i][1]};
-const cs=c=>C[c].s.reduce((t,_,i)=>t+sc(c,i),0);
-const fa=n=>(Math.round(n*10)/10).toLocaleString('fa-IR');
-const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-let cur=0,armed=false;const open=new Set(),app=document.getElementById('app');
+const cs=c=>C[c].s.reduce((t,_,i)=>t+sc(c,i),0),tot=()=>C.reduce((t,_,c)=>t+cs(c),0);
+const prog=()=>{let d=0,a=0;C.forEach((x,c)=>x.s.forEach((_,i)=>{a++;if(lvs(c,i).slice(0,nEl(c)).some(v=>v>0))d++}));return[d,a]};
+let cur=0,armD=false,mnu=null,M={};const open=new Set(),app=$('#app');
+const eff=()=>S.p.theme=='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):S.p.theme;
+const seg=(p,o,v)=>`<div class="seg">${o.map(([k,l])=>`<button data-s="${p}|${k}" class="${k==v?'on':''}">${l}</button>`).join('')}</div>`;
+const tg=(p,v)=>`<button class="tg${v?' on':''}" data-t="${p}" role="switch" aria-checked="${!!v}"></button>`;
+const fo=id=>S.p.fold[id]??(id!='proj');
+const pr=p=>{const k=p.split('.');let o=S.p;while(k.length>1)o=o[k.shift()];return[o,k[0]]};
 
 function home(){
- const tot=C.reduce((t,_,c)=>t+cs(c),0),en=[0,1,2,3,4,5].reduce((t,c)=>t+cs(c),0),rs=cs(6);
- let done=0,all=0;C.forEach((x,c)=>x.s.forEach((_,i)=>{all++;if(lvs(c,i).slice(0,nEl(c)).some(v=>v>0))done++}));
- let g=0;C.forEach((x,c)=>{if(x.w-cs(c)>x.w-cs(g))g=c});
+ const t=tot(),en=[0,1,2,3,4,5].reduce((a,c)=>a+cs(c),0),[d,a]=prog();let g=0;C.forEach((x,c)=>{if(x.w-cs(c)>C[g].w-cs(g))g=c});
  const L={
-  crit:`<section class="card"><h2>امتیاز معیارها</h2>${C.map((x,c)=>`<button class="row" data-go="${c}"><span>${x.n}</span><span class="bar"><i style="width:${cs(c)/x.w*100}%"></i></span><span class="rv">${fa(cs(c))}<small>/${fa(x.w)}</small></span></button>`).join('')}</section>`,
-  done:`<section class="card"><h2>پیشرفت تکمیل</h2><p class="mute">${fa(done)} از ${fa(all)} زیرمعیار امتیاز گرفته‌اند.</p><span class="bar lg"><i style="width:${done/all*100}%"></i></span></section>`,
-  focus:`<section class="card"><h2>اولویت بهبود</h2>${tot==0?'<p class="mute">هنوز امتیازی ثبت نشده است. از معیار رهبری شروع کنید.</p>':`<p class="mute">بیشترین فاصله تا حداکثر امتیاز مربوط به «${C[g].n}» است (${fa(C[g].w-cs(g))} امتیاز).</p>`}<p><button class="btn" data-go="${tot==0?0:g}">${tot==0?'شروع ارزیابی':'ارزیابی '+C[g].n}</button></p></section>`
- };
- return `<section class="card"><h2>امتیاز کل</h2><div class="big">${fa(tot)} <small>از ۱٬۰۰۰</small></div><span class="bar lg"><i style="width:${tot/10}%"></i></span><div class="two"><div>توانمندسازها<b>${fa(en)}</b>از ۵۵۰</div><div>نتایج<b>${fa(rs)}</b>از ۴۵۰</div></div></section>`+S.p.order.map(k=>L[k]).join('');
+ crit:`<section class="lc"><h2>امتیاز معیارها</h2>${C.map((x,c)=>`<button class="cr" data-gc="${c}"><span>${x.n}</span><span class="bar"><i style="width:${cs(c)/x.w*100}%"></i></span><span class="v">${fa(cs(c))}<small>/${fa(x.w)}</small></span></button>`).join('')}</section>`,
+ done:`<section class="lc"><h2>پیشرفت تکمیل</h2><p class="mute">${fa(d)} از ${fa(a)} زیرمعیار امتیاز گرفته‌اند.</p><span class="bar lg2"><i style="width:${d/a*100}%"></i></span></section>`,
+ focus:`<section class="lc"><h2>اولویت بهبود</h2><p class="mute">${t==0?'هنوز امتیازی ثبت نشده است. از معیار رهبری شروع کنید.':`بیشترین فاصله تا حداکثر مربوط به «${C[g].n}» است (${fa(C[g].w-cs(g))} امتیاز).`}</p><button class="bt go" data-gc="${t==0?0:g}">${t==0?'شروع امتیازدهی':'امتیازدهی '+C[g].n}</button></section>`};
+ return `<section class="lc navy"><h2>امتیاز کل · ${esc(pj().name)}</h2><div class="big">${fa(t)} <small>از ۱٬۰۰۰</small></div><span class="bar lg2"><i style="width:${t/10}%"></i></span><div class="two"><div>توانمندسازها<b>${fa(en)}</b>از ۵۵۰</div><div>نتایج<b>${fa(cs(6))}</b>از ۴۵۰</div></div></section>`+S.p.order.map(k=>L[k]).join('');
 }
 function assess(){
  const x=C[cur],els=x.r?R:E;
- return `<div class="chips">${C.map((y,c)=>`<button class="chip${c==cur?' on':''}" data-c="${c}">${y.n}</button>`).join('')}</div>
- <section class="card"><h2>${x.n}</h2><p class="mute">امتیاز فعلی ${fa(cs(cur))} از ${fa(x.w)}. برای هر عنصر، سطح شواهد را انتخاب کنید.</p></section>
- ${x.s.map(([n,w],i)=>{const k=K(cur,i);return `<details class="card" data-k="${k}"${open.has(k)?' open':''}><summary><span>${n}</span><em>${fa(sc(cur,i))}/${fa(w)}</em></summary><div class="in">${els.map((e,j)=>`<div class="el"><b>${e}</b><div class="seg">${LV.map((v,l)=>`<button data-k="${k}" data-j="${j}" data-l="${l}" class="${lvs(cur,i)[j]==l?'on':''}">${fa(v)}٪</button>`).join('')}</div></div>`).join('')}<textarea data-n="${k}" placeholder="شواهد و توضیح: چگونه این موضوع را اجرا می‌کنید؟">${esc(S.note[k]||'')}</textarea></div></details>`}).join('')}`;
+ return `<div class="chips${S.p.chips=='v'?' v':''}">${C.map((y,c)=>`<button class="chip${c==cur?' on':''}" data-c="${c}">${y.n}</button>`).join('')}</div>
+ <section class="lc navy"><h2>${x.n} · ${esc(pj().name)}</h2><p class="mute" style="margin:0">امتیاز ${fa(cs(cur))} از ${fa(x.w)}. برای هر عنصر سطح شواهد را انتخاب کنید.</p></section>
+ ${x.s.map(([n,w],i)=>{const k=cur+'.'+i;return `<details class="lc" data-k="${k}"${open.has(k)?' open':''}><summary><span>${n}</span><em>${fa(sc(cur,i))}/${fa(w)}</em></summary><div class="in">${els.map((e,j)=>`<div class="el"><b>${e}</b><div class="seg">${LV.map((v,l)=>`<button data-k="${k}" data-j="${j}" data-l="${l}" class="${lvs(cur,i)[j]==l?'on':''}">${fa(v)}٪</button>`).join('')}</div></div>`).join('')}<textarea data-n="${k}" placeholder="شواهد: چگونه این موضوع را اجرا می‌کنید؟">${esc(D().note[k]||'')}</textarea></div></details>`}).join('')}`;
 }
+function book(){
+ return `<section class="lc navy"><div class="lh"><span class="ic">📘</span><div class="lt"><b>کتابچه الگوی تعالی سازمانی</b><small>ویرایش ۱۴۰۴ · مرکز تعالی سازمانی، سازمان مدیریت صنعتی</small></div></div><p style="margin:12px 0 0"><a class="bt go" href="${PDF}" target="_blank" rel="noopener">باز کردن متن کامل (PDF)</a></p></section>
+ <details class="lc purple"><summary>مفاهیم بنیادین (۱۰)</summary><ol>${CO.map(x=>`<li>${x}</li>`).join('')}</ol></details>
+ ${C.map((x,c)=>`<details class="lc ${c%2?'green':'dark'}"><summary><span>${x.n}</span><em>${fa(x.w)} امتیاز</em></summary><p class="mute">${DS[c]}</p><ul>${x.s.map(([n,w])=>`<li>${n} <em>(${fa(w)})</em></li>`).join('')}</ul><button class="bt go" data-gc="${c}">امتیازدهی به ${x.n}</button></details>`).join('')}
+ <section class="lc dark"><b>منطق ارزیابی</b><p class="mute" style="margin:6px 0 0">توانمندسازها بر سه عنصر رویکرد، جاری‌سازی و ارزیابی و اصلاح سنجیده می‌شوند. نتایج بر دو عنصر مربوط بودن و قابلیت استفاده، و عملکرد (روند حداقل ۳ ساله، اهداف، مقایسه‌ها و تمرکز بر آینده).</p></section>`;
+}
+const report=()=>`گزارش امتیاز · ${pj().name}\n`+C.map((x,c)=>`${x.n}: ${fa(cs(c))} از ${fa(x.w)}`).join('\n')+`\nمجموع: ${fa(tot())} از ۱٬۰۰۰`;
+function out(){return `<section class="lc dark"><h2>خروجی کل</h2><p class="mute">خلاصه امتیازهای پروژه «${esc(pj().name)}»</p><textarea id="rp" rows="11" readonly>${esc(report())}</textarea><p><button class="bt go" data-cp>📋 کپی خلاصه</button></p><p class="mute">${M.cp||''}</p></section>`}
+
+const CD={
+proj:['navy','🗂️','پروژه (اظهارنامه)','',()=>`<p class="mute">هر پروژه یک اظهارنامه تعالی است. برای هر سازمان یا دوره، یک پروژه بسازید.</p><div class="seg">${S.projects.map(p=>`<button data-ps="${p.id}" class="${p.id==S.cur?'on':''}">${esc(p.name)}</button>`).join('')}</div><div class="row"><input id="pn" placeholder="نام پروژه جدید..."><button class="bt go" data-pa>➕ افزودن</button></div><button class="bt" data-pd>🗑️ ${armD?'دوباره بزنید تا حذف شود':'حذف «'+esc(pj().name)+'»'}</button>`],
+tpl:['purple','🧩','قالب','',()=>`<p class="mute">الگوی فعال: الگوی تعالی سازمانی ویرایش ۱۴۰۴ با ۷ معیار و ۱۰۰۰ امتیاز.</p><div class="seg"><button class="on">ویرایش ۱۴۰۴</button></div>`],
+guide:['green','📖','دفترچه راهنما','راهنمای گام‌به‌گام استفاده از لایه‌های برنامه',()=>`<ol><li>در تنظیمات یک پروژه (اظهارنامه) بسازید.</li><li>از کتابچه، مفاهیم و معیارها را بخوانید.</li><li>در اظهارنامه برای هر زیرمعیار سطح شواهد را بزنید و توضیح بنویسید.</li><li>امتیاز کل را در داشبورد ببینید و از خروجی کپی کنید.</li></ol>`],
+stat:['dark','⭐','وضعیت پروژه','',()=>{const[d,a]=prog();return `<p class="mute">پروژه فعال: «${esc(pj().name)}»</p><b>${fa(tot())} از ۱٬۰۰۰ امتیاز · ${fa(d)} از ${fa(a)} زیرمعیار</b>`}],
+sec:['navy','🔐','امنیت، پشتیبانی','امنیت داده و مدیریت پشتیبان‌گیری و بازیابی',()=>{const L=S.p.lock,A=S.p.auto,sn=lastSnap();return `<div class="sc"><h3>🔒 قفل برنامه</h3><p class="mute">با فعال‌سازی، هر بار که برنامه باز شود باید PIN وارد کنید. این قفل داده‌ها را رمزنگاری نمی‌کند و فقط از دیده‌شدن اظهارنامه روی همین دستگاه جلوگیری می‌کند.</p><div class="rw"><b>فعال‌سازی قفل برنامه</b>${tg('lock.on',L.on)}</div><p class="mute">طول PIN</p>${seg('lock.len',[[4,'۴ رقم'],[6,'۶ رقم']],L.len)}<div class="row"><input id="pp" type="password" inputmode="numeric" maxlength="6" placeholder="PIN جدید"><button class="bt go" data-pin>ثبت PIN</button></div><p class="mute">${M.pin||''}</p></div>
+<div class="sc"><h3>💾 پشتیبان‌گیری و بازیابی داده‌ها</h3><p class="mute">پشتیبان شامل همه پروژه‌ها، امتیازها، یادداشت‌ها و تنظیمات است. متن پشتیبان را در جای امنی نگه دارید.</p><div class="bg2"><button class="bb" data-bk><span>⬆️☁️</span><b>ایجاد پشتیبان</b><small>خروجی کل داده‌ها (JSON)</small></button><button class="bb" data-rs><span>⬇️☁️</span><b>بازیابی پشتیبان</b><small>چسباندن و وارد کردن</small></button></div><textarea id="bj" rows="4" placeholder="متن پشتیبان اینجا ساخته یا چسبانده می‌شود"></textarea><p class="mute">${M.bk||''}</p>
+<h3 style="margin-top:14px">☁️ پشتیبان‌گیری خودکار</h3><div class="rw"><b>فعال‌سازی پشتیبان‌گیری خودکار</b>${tg('auto.on',A.on)}</div><p class="mute">نسخه‌های خودکار در حافظه همین مرورگر نگهداری می‌شوند و فقط وقتی برنامه باز است گرفته می‌شوند.</p><p class="mute">بازه زمانی تکرار</p>${seg('auto.min',[[15,'۱۵ دقیقه'],[60,'۱ ساعت'],[360,'۶ ساعت']],A.min)}<p class="mute">${sn?'آخرین نسخه: '+new Date(sn.t).toLocaleString('fa-IR'):'هنوز نسخه خودکاری گرفته نشده است.'}</p>${sn?'<button class="bt" data-ra>↩ بازیابی آخرین نسخه خودکار</button>':''}</div>`}],
+font:['purple','🔤','قلم برنامه','',()=>`<p class="mute">اندازه متن برنامه</p>${seg('fs',[[0.9,'کوچک'],[1,'متوسط'],[1.12,'بزرگ']],S.p.fs)}`],
+fab:['green','🚀','دکمه‌های شناور دسترسی سریع','کتابچه تعالی و اظهارنامه تعالی',()=>{const F=S.p.fab;return `<p class="mute">دکمه‌ها روی همه صفحه‌ها نمایش داده می‌شوند تا ارزیابی و امتیازدهی بدون رفت‌وآمد انجام شود.</p><div class="sc"><div class="rw"><h3>📘 کتابچه تعالی سازمانی</h3>${tg('fab.book',F.book)}</div><p class="mute" style="margin:0">باز کردن مفاهیم، معیارها و منطق ارزیابی ویرایش ۱۴۰۴</p></div><div class="sc"><div class="rw"><h3>📄 اظهارنامه تعالی سازمانی</h3>${tg('fab.decl',F.decl)}</div><p class="mute" style="margin:0">رفتن به پروژه فعال برای ارزیابی و امتیازدهی</p></div><p class="mute">جایگاه دکمه‌ها</p>${seg('fab.side',[['l','چپ'],['r','راست']],F.side)}`}],
+bg:['purple','🎨','رنگ زمینه برنامه','',()=>seg('theme',[['light','☀️ روشن'],['dark','🌙 تیره']],eff())],
+pal:['green','🎨','پوسته لایه‌های برنامه','',()=>`<div class="seg">${Object.entries(PL).map(([k,[l,c]])=>`<button class="sw${S.p.pal==k?' on':''}" data-s="pal|${k}"><i style="background:${c}"></i> ${l}</button>`).join('')}</div>`],
+layout:['purple','📋','چیدمان نمایش فهرست لایه‌ها','افقی (وضعیت کنونی) یا آبشاری عمودی',()=>seg('chips',[['h','افقی'],['v','آبشاری عمودی']],S.p.chips)],
+lorder:['navy','↕️','ترتیب لایه‌ها','ترتیب نمایش لایه‌های داشبورد را سفارشی جابه‌جا کن.',()=>S.p.order.map((k,i)=>`<div class="ord"><span>${LAY[k]}</span><span><button data-m="${i},-1" aria-label="بالا">▲</button><button data-m="${i},1" aria-label="پایین">▼</button></span></div>`).join('')],
+priv:['dark','🛡️','سیاست حفظ حریم خصوصی','',()=>`<p class="mute">همه داده‌ها فقط روی همین دستگاه و در حافظه مرورگر ذخیره می‌شوند و به هیچ سرور یا شخص دیگری ارسال نمی‌شوند.</p>`],
+about:['dark','ℹ️','درباره تعالی','',()=>`<p class="mute">تعالی ابزار خودارزیابی و امتیازدهی بر اساس الگوی تعالی سازمانی ویرایش ۱۴۰۴ (سازمان مدیریت صنعتی) است. هر پروژه یک اظهارنامه تعالی است. امتیازها صرفاً برای خودارزیابی‌اند و باید مستقل بررسی شوند. نسخه ۱٫۰</p>`]};
 function prefs(){
- const t=S.p.theme;
- return `<details class="card" open><summary>ظاهر</summary><div class="in"><div class="el"><b>پوسته</b><div class="seg">${[['light','روشن'],['dark','تیره'],['system','سیستم']].map(([v,l])=>`<button data-t="${v}" class="${t==v?'on':''}">${l}</button>`).join('')}</div></div><div class="el"><b>رنگ تأکیدی</b><div class="sws">${Object.entries(PAL).map(([k,[l,c]])=>`<button class="sw${S.p.pal==k?' on':''}" data-p="${k}"><i style="background:${c}"></i>${l}</button>`).join('')}</div></div></div></details>
- <details class="card"><summary>چیدمان داشبورد</summary><div class="in">${S.p.order.map((k,i)=>`<div class="ord"><span>${LAY[k]}</span><span><button data-m="${i}" data-d="-1" aria-label="بالا">▲</button><button data-m="${i}" data-d="1" aria-label="پایین">▼</button></span></div>`).join('')}</div></details>
- <details class="card"><summary>داده‌ها</summary><div class="in"><p class="mute">امتیازها و یادداشت‌ها فقط روی همین دستگاه ذخیره می‌شوند.</p><p><button class="btn ghost" data-reset>${armed?'دوباره بزنید تا همه پاک شود':'پاک‌کردن همه امتیازها'}</button></p></div></details>`;
+ return `<h2 style="font-size:1.4em;margin:0 0 12px">تنظیمات</h2>`+S.p.cards.map(id=>{const[c,ic,t,sb,fn]=CD[id],f=fo(id);
+ return `<section class="lc ${c}"><div class="lh"><button class="mn" data-mn="${id}" aria-label="منو">⋮</button><span class="ic">${ic}</span><div class="lt"><b>${t}</b>${sb?`<small>${sb}</small>`:''}</div><button class="ch" data-f="${id}" aria-label="باز و بسته">${f?'▼':'▲'}</button></div>${mnu==id?`<div class="mu"><button data-mv="${id},-1">▲ بالاتر</button><button data-mv="${id},1">▼ پایین‌تر</button></div>`:''}${f?'':`<div class="lb">${fn()}</div>`}</section>`}).join('');
 }
-function theme(){const d=document.documentElement;d.dataset.pal=S.p.pal;S.p.theme=='system'?d.removeAttribute('data-theme'):d.dataset.theme=S.p.theme}
-function route(){
- const h=location.hash.slice(1),v=['assess','prefs'].includes(h)?h:'home';
- app.innerHTML=v=='home'?home():v=='assess'?assess():prefs();
- ['home','assess','prefs'].forEach(n=>document.getElementById('n-'+n).classList.toggle('on',n==v));
-}
-addEventListener('hashchange',()=>{armed=false;route();scrollTo(0,0)});
+const lastSnap=()=>{try{return JSON.parse(localStorage.getItem('taali2s'))}catch(e){return null}};
+let T;const snap=()=>{try{localStorage.setItem('taali2s',JSON.stringify({t:Date.now(),s:S}))}catch(e){}};
+const arm=()=>{clearInterval(T);if(S.p.auto.on)T=setInterval(snap,S.p.auto.min*6e4)};
+const ap=()=>{const r=document.documentElement;S.p.theme=='auto'?r.removeAttribute('data-theme'):r.dataset.theme=S.p.theme;r.style.setProperty('--acc',PL[S.p.pal][1]);r.style.setProperty('--fs',S.p.fs);$('#th').textContent=eff()=='dark'?'☀️':'🌙';$('#pj').textContent=pj().name;const f=S.p.fab,b=$('#fab');b.className=f.side;b.innerHTML=(f.book?'<button data-go="book">📘 کتابچه</button>':'')+(f.decl?'<button data-go="assess">📄 اظهارنامه</button>':'')};
+function route(){const h=location.hash.slice(1),v=['assess','book','out','prefs'].includes(h)?h:'home';app.innerHTML={home,assess,book,out,prefs}[v]();document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.n==v));ap()}
+addEventListener('hashchange',()=>{armD=false;mnu=null;route();scrollTo(0,0)});
+const go=h=>{location.hash.slice(1)==h?route():location.hash='#'+h};
 app.addEventListener('toggle',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k)e.target.open?open.add(k):open.delete(k)},true);
-app.addEventListener('input',e=>{const k=e.target.dataset.n;if(k){S.note[k]=e.target.value;save()}});
-app.addEventListener('click',e=>{
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.n){D().note[t.dataset.n]=t.value;save()}if(t.id=='lp'&&t.value==S.p.lock.pin)$('#lk').hidden=true;else if(t.id=='lp'&&t.value.length>=S.p.lock.len)$('#lm').textContent='PIN نادرست است.'});
+document.addEventListener('click',async e=>{
+ if(e.target.closest('#th')){S.p.theme=eff()=='dark'?'light':'dark';save();return route()}
+ if(e.target.closest('#pj')){S.p.fold.proj=false;save();return go('prefs')}
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if(d.go!==undefined){cur=+d.go;location.hash='#assess'}
- else if(d.c!==undefined){cur=+d.c;route()}
- else if(d.l!==undefined){const a=S.lv[d.k]||[0,0,0];a[+d.j]=+d.l;S.lv[d.k]=a;save();route()}
- else if(d.t){S.p.theme=d.t;save();theme();route()}
- else if(d.p){S.p.pal=d.p;save();theme();route()}
- else if(d.m!==undefined){const i=+d.m,j=i+ +d.d,o=S.p.order;if(j>=0&&j<o.length){[o[i],o[j]]=[o[j],o[i]];save();route()}}
- else if(d.reset!==undefined){if(armed){S.lv={};S.note={};armed=false;save()}else armed=true;route()}
+ if(d.go)return go(d.go);
+ if(d.gc!==undefined){cur=+d.gc;return go('assess')}
+ if(d.c!==undefined){cur=+d.c}
+ else if(d.l!==undefined){const a=D().lv[d.k]||[0,0,0];a[+d.j]=+d.l;D().lv[d.k]=a}
+ else if(d.f){S.p.fold[d.f]=!fo(d.f)}
+ else if(d.mn){mnu=mnu==d.mn?null:d.mn;return route()}
+ else if(d.mv){const[id,k]=d.mv.split(','),a=S.p.cards,i=a.indexOf(id),j=i+ +k;if(j>=0&&j<a.length)[a[i],a[j]]=[a[j],a[i]]}
+ else if(d.m){const[i,k]=d.m.split(','),o=S.p.order,j=+i+ +k;if(j>=0&&j<o.length)[o[i],o[j]]=[o[j],o[i]]}
+ else if(d.s){const[p,v]=d.s.split('|'),[o,k]=pr(p);o[k]=/^[\d.]+$/.test(v)?+v:v;if(p=='auto.min')arm()}
+ else if(d.t){const[o,k]=pr(d.t);if(d.t=='lock.on'&&!o[k]&&!S.p.lock.pin){M.pin='ابتدا یک PIN ثبت کنید.';return route()}o[k]=o[k]?0:1;if(d.t=='auto.on'){arm();if(o[k])snap()}}
+ else if(d.ps){S.cur=d.ps;armD=false}
+ else if(d.pa){const n=($('#pn').value||'').trim();if(n){const id='p'+Date.now();S.projects.push({id,name:n});S.cur=id}}
+ else if(d.pd){if(S.projects.length<2){armD=false}else if(armD){S.projects=S.projects.filter(p=>p.id!=S.cur);delete S.d[S.cur];S.cur=S.projects[0].id;armD=false}else{armD=true;return route()}}
+ else if(d.pin){const v=$('#pp').value;if(v.length==S.p.lock.len&&/^\d+$/.test(v)){S.p.lock.pin=v;M.pin='PIN ثبت شد.'}else M.pin='PIN باید '+fa(S.p.lock.len)+' رقم و فقط عدد باشد.'}
+ else if(d.bk){const j=JSON.stringify(S);$('#bj').value=j;try{await navigator.clipboard.writeText(j);M.bk='پشتیبان ساخته و کپی شد. آن را در جای امنی ذخیره کنید.'}catch(x){M.bk='پشتیبان ساخته شد. متن را انتخاب و کپی کنید.'}const t=$('#bj').value;save();route();$('#bj').value=t;return}
+ else if(d.rs||d.ra){try{const x=d.ra?lastSnap().s:JSON.parse($('#bj').value);if(!Array.isArray(x.projects))throw 0;S=mg(DEF(),x);M.bk='بازیابی انجام شد.'}catch(x){M.bk='متن پشتیبان معتبر نیست.'}}
+ else if(d.cp){const t=report();try{await navigator.clipboard.writeText(t);M.cp='کپی شد.'}catch(x){const r=$('#rp');r.select();M.cp=document.execCommand&&document.execCommand('copy')?'کپی شد.':'متن را انتخاب و کپی کنید.'}return route()}
+ else return;
+ save();route();
 });
-theme();route();
+const tf=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tehran',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}),dfa=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Tehran'}),dfe=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Tehran'});
+const tick=()=>{const n=new Date();$('#tm').textContent=tf.format(n);$('#dt').textContent=dfa.format(n)+' · '+dfe.format(n)};tick();setInterval(tick,1000);
+if(S.p.lock.on&&S.p.lock.pin){$('#lk').hidden=false;$('#lp').maxLength=S.p.lock.len}
+arm();route();
 </script>
 </body>
 </html>
