@@ -15,6 +15,7 @@ jobs:
       - name: Add iOS platform (first run)
         run: |
           [ -d ios ] || npx cap add ios
+          npx capacitor-assets generate --ios || echo 'assets skipped'
           npx cap sync ios
       # ---- ۱) بدون حساب اپل: آرشیو بدون امضا (برای بررسی کامپایل؛ روی دستگاه نصب نمی‌شود) ----
       - name: Build unsigned archive

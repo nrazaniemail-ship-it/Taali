@@ -19,6 +19,7 @@ jobs:
       - name: Add Android platform (first run)
         run: |
           [ -d android ] || npx cap add android
+          npx capacitor-assets generate --android || echo 'assets skipped'
           npx cap sync android
       - name: Build debug APK
         working-directory: android
