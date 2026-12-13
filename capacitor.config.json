@@ -1,6 +1,6 @@
 {
   "appId": "ir.taali.app",
-  "appName": "تعالی",
+  "appName": "نجات",
   "webDir": "www",
   "server": { "androidScheme": "https" },
   "ios": { "contentInset": "always" }

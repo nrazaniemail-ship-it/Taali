@@ -2,7 +2,7 @@
   "name": "taali-app",
   "version": "1.0.0",
   "private": true,
-  "description": "تعالی - ارزیابی تعالی سازمانی (نسخه اندروید و iOS)",
+  "description": "نجات - نرم‌افزار جامع ارزیابی تعالی (نسخه اندروید و iOS)",
   "scripts": {
     "prepare:www": "node scripts/prepare.js",
     "sync": "npm run prepare:www && npx cap sync"
