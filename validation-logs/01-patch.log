@@ -1,6 +1,0 @@
-8f72840cf74bf0e4642369a2cfbebd5221c5dda2
-?? validation-logs/
-sha256sum: pishran-web-typescript-fix.patch: No such file or directory
-error: can't open patch 'pishran-web-typescript-fix.patch': No such file or directory
-error: can't open patch 'pishran-web-typescript-fix.patch': No such file or directory
-PATCH_EXIT_CODE=128
